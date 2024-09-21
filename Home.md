@@ -2,8 +2,9 @@
 
 ## 既存実装概要
 - [PiZeroWebSerialConsole.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/PiZeroWebSerialConsole.html)
-- [MonacoEditorWindow.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/MonacoEditorWindow.html)
 - [WiFiPanel.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/WiFiPanel.html)
+- [chirimenPanel.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/chirimenPanel.html)
+- [MonacoEditorWindow.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/MonacoEditorWindow.html)
 
 ## 概要設計
 
