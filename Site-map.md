@@ -2,7 +2,7 @@
 
 ```sh
 サイトマップ
-├── top
+├── layout-main
 │    ├── console
 │    ├── editor
 │    ├── wifi-setting
