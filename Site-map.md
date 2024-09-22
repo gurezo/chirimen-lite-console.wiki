@@ -3,11 +3,11 @@
 ```sh
 サイトマップ
 ├── top
-|    ├── console
-|    ├── editor
-|    ├── wifi-setting
-|    ├── page-not-found
-|    └── pin-assign
+│    ├── console
+│    ├── editor
+│    ├── wifi-setting
+│    ├── page-not-found
+│    └── pin-assign
 ├── unsupported-browser
 └── page-not-found
 ```
