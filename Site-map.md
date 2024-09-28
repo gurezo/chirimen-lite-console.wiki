@@ -4,9 +4,13 @@
 サイトマップ
 ├── layout-main
 │    ├── console
-│    ├── editor
+│    └── pin-editor
+├── dialog
 │    ├── wifi-setting
-│    ├── page-not-found
+│    ├── Get Example
+│    ├── Setup CHIRIMEN
+│    ├── I2C Detect
+│    ├── File Upload
 │    └── pin-assign
 ├── unsupported-browser
 └── page-not-found
