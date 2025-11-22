@@ -1,3 +1,13 @@
+## 画面
+
+### 接続前
+
+![Image](https://github.com/gurezo/private-task/assets/7631567/e7c716f5-2c96-4579-bb38-e61c1f5750d6)
+
+### 接続後
+
+![Image](https://github.com/gurezo/private-task/assets/7631567/5b752fc9-4430-4121-883d-7914b4e7d337)
+
 
 ## startConnection
 
