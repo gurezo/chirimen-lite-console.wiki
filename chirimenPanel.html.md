@@ -13,8 +13,12 @@
 <img width="458" height="183" alt="スクリーンショット 2025-11-22 16 34 27" src="https://github.com/user-attachments/assets/f1feb05c-cd8c-4c81-a7fd-c4d88da19a39" />
 
 ### get Example
+
 <img width="1126" height="692" alt="スクリーンショット 2025-11-22 16 36 45" src="https://github.com/user-attachments/assets/29d743be-88ec-43c7-993b-531356895e45" />
 
+### Resident App Conf.
+
+<img width="479" height="295" alt="スクリーンショット 2025-11-22 16 37 35" src="https://github.com/user-attachments/assets/a5749b3a-9426-4df0-bb90-950a61c633c4" />
 
 
 
