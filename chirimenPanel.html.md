@@ -1,6 +1,23 @@
 ## 画面
-
+### root
 <img width="531" height="649" alt="スクリーンショット 2025-11-22 16 31 22" src="https://github.com/user-attachments/assets/16151be6-6aec-4913-becb-c2b88e1b7be4" />
+
+### setup chirimen
+
+<img width="588" height="215" alt="スクリーンショット 2025-11-22 16 36 01" src="https://github.com/user-attachments/assets/dd434fa3-17c1-4346-9c31-6f16dd83498e" />
+
+<img width="486" height="120" alt="スクリーンショット 2025-11-22 16 35 23" src="https://github.com/user-attachments/assets/f5189324-8f9d-4d05-91e4-4a431b211983" />
+
+### i2cdetect
+
+<img width="458" height="183" alt="スクリーンショット 2025-11-22 16 34 27" src="https://github.com/user-attachments/assets/f1feb05c-cd8c-4c81-a7fd-c4d88da19a39" />
+
+### get Example
+<img width="1126" height="692" alt="スクリーンショット 2025-11-22 16 36 45" src="https://github.com/user-attachments/assets/29d743be-88ec-43c7-993b-531356895e45" />
+
+
+
+
 
 ## onload
 
