@@ -1,3 +1,12 @@
+## 画面
+
+### scan
+<img width="645" height="586" alt="スクリーンショット 2025-11-22 16 40 12" src="https://github.com/user-attachments/assets/e77ffa6d-6773-4549-a1ea-81e28b014cce" />
+
+### info
+
+<img width="624" height="574" alt="スクリーンショット 2025-11-22 16 40 21" src="https://github.com/user-attachments/assets/ea64eef0-5d51-452c-ae4f-00959898404f" />
+
 ## onload
 
 - 各種定義
