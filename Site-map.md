@@ -16,3 +16,7 @@
 ### Wifi 表示
 
 <img width="638" height="375" alt="スクリーンショット 2025-11-23 15 07 30" src="https://github.com/user-attachments/assets/11e3faca-5eb1-4c1d-beef-636b91a0641b" />
+
+### エディタ 表示
+
+<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 23 14" src="https://github.com/user-attachments/assets/145554ad-7b2f-4e34-9457-4b55ec20bd43" />
