@@ -20,3 +20,7 @@
 ### エディタ 表示
 
 <img width="638" height="375" alt="スクリーンショット 2025-11-23 15 23 14" src="https://github.com/user-attachments/assets/145554ad-7b2f-4e34-9457-4b55ec20bd43" />
+
+### Example 表示
+
+<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 27 50" src="https://github.com/user-attachments/assets/98ef0d5d-7f84-4b28-8e1c-5f1c9b5f1508" />
