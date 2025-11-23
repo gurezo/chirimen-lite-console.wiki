@@ -12,3 +12,7 @@
 ### ピンアサイン表示
 
 <img width="623" height="392" alt="スクリーンショット 2025-11-23 14 55 15" src="https://github.com/user-attachments/assets/29e1788f-b6d9-4e62-b947-d7561ec77b3b" />
+
+### Wifi 表示
+
+<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 07 30" src="https://github.com/user-attachments/assets/11e3faca-5eb1-4c1d-beef-636b91a0641b" />
