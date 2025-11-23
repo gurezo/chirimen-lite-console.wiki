@@ -1,3 +1,14 @@
 基本的に [PiZeroWebSerialConsole](https://github.com/chirimen-oh/PiZeroWebSerialConsole) を参考にするが積極的に構成を見直す
 
-<img alt="スクリーンショット 2025-11-22 16 44 50" src="https://github.com/user-attachments/assets/3b5519e3-d891-4f69-a9c6-4eff05ae9d03" />
+### Web Serail 接続前
+
+<img width="638" height="375" alt="スクリーンショット 2025-11-23 14 51 27" src="https://github.com/user-attachments/assets/f7ad168d-5c4a-461a-8cf3-ec0320e6d9b9" />
+
+
+### Web Serail 接続後
+
+<img width="638" height="375" alt="スクリーンショット 2025-11-23 14 48 12" src="https://github.com/user-attachments/assets/7907f34d-9768-459c-a570-8802ac52e3ba" />
+
+### ピンアサイン表示
+
+<img width="623" height="392" alt="スクリーンショット 2025-11-23 14 55 15" src="https://github.com/user-attachments/assets/29e1788f-b6d9-4e62-b947-d7561ec77b3b" />
