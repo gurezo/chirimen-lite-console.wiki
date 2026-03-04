@@ -1,3 +1,4 @@
+
 ## CHIRIMEN Lite Dashboard 実装プラン
 
 ### 1. ルーティング & サイトマップ設計
@@ -64,10 +65,22 @@ flowchart TD
   - feature libs (`console`, `wifi`, `example` 等) → infrastructure libs (`web-serial`, `shared/ui`, `dialogs`, `shared/guards`) に依存。
   - 横方向依存は最小限にし、UI 専用 libs（`shared/ui`, `dialogs`）を通じて見た目を共有。
 
-### 修正版 mermaid（サブグラフなし・GitHub Wiki 向け）
+### 反映内容のポイント
 
-GitHub Wiki での互換性を優先して、サブグラフや少し凝った構文をやめたシンプル版にしました。  
-`2. Nx ライブラリ構成の整理・役割定義` の mermaid 部分を、以下に差し替えてください。
+**2. Nx ライブラリ構成の整理・役割定義** を、以下の方針で読み替えてください。
+
+- **依存関係の前提を修正**
+  - `apps/dashboard` → `libs/console` / `libs/unsupported-browser` / `libs/page-not-found`
+  - `libs/console` → `libs/editor`（エディタ画面の直接利用）
+  - `libs/editor` → `libs/web-serial`（保存時に Web Serial 経由で Raspbian OS に書き込み）
+  - `libs/chirimen-panel`（ある場合） → `libs/editor`, `libs/web-serial`（ターミナル + エディタのレイアウト担当）
+- それ以外の feature libs（`wifi`, `i2cdetect`, `example`, `remote`, `chirimen-setup`, `file-manager` など）は、引き続き `libs/console` から利用する形にする。
+
+---
+
+### 差し替え用 mermaid（`2. Nx ライブラリ構成の整理・役割定義`）
+
+プラン内の mermaid を、以下に差し替えてください。
 
 ```mermaid
 flowchart LR
@@ -94,13 +107,16 @@ flowchart LR
   appDashboard --> unsupportedLib
   appDashboard --> pnfLib
 
-  consoleLib --> panel
+  consoleLib --> editorLib
   consoleLib --> wifiLib
   consoleLib --> exampleLib
   consoleLib --> remoteLib
   consoleLib --> i2cLib
   consoleLib --> setupLib
   consoleLib --> fileMgrLib
+  consoleLib --> panel
+
+  editorLib --> webserial
 
   panel --> editorLib
   panel --> webserial
@@ -115,6 +131,7 @@ flowchart LR
   consoleLib --> sharedUi
   consoleLib --> guards
   panel --> sharedUi
+  editorLib --> sharedUi
   wifiLib --> sharedUi
   i2cLib --> sharedUi
   exampleLib --> sharedUi
@@ -124,6 +141,7 @@ flowchart LR
   setupLib --> sharedUi
   fileMgrLib --> sharedUi
 ```
+
 ---
 
 ### 3. 画面単位の責務分担とコンポーネント設計方針
