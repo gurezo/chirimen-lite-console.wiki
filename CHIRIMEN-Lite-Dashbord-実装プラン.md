@@ -76,32 +76,26 @@ flowchart TD
   - `libs/chirimen-panel`（ある場合） → `libs/editor`, `libs/web-serial`（ターミナル + エディタのレイアウト担当）
 - それ以外の feature libs（`wifi`, `i2cdetect`, `example`, `remote`, `chirimen-setup`, `file-manager` など）は、引き続き `libs/console` から利用する形にする。
 
----
-
-### 差し替え用 mermaid（`2. Nx ライブラリ構成の整理・役割定義`）
-
-プラン内の mermaid を、以下に差し替えてください。
-
 ```mermaid
-flowchart LR
-  appDashboard["apps/dashboard"]
+graph LR
+  appDashboard[apps/dashboard]
 
-  sharedUi["libs/shared/ui"]
-  dialogs["libs/dialogs"]
-  guards["libs/shared/guards"]
-  webserial["libs/web-serial"]
+  sharedUi[libs/shared/ui]
+  dialogs[libs/dialogs]
+  guards[libs/shared/guards]
+  webserial[libs/web-serial]
 
-  consoleLib["libs/console"]
-  panel["libs/chirimen-panel"]
-  editorLib["libs/editor"]
-  wifiLib["libs/wifi"]
-  i2cLib["libs/i2cdetect"]
-  exampleLib["libs/example"]
-  unsupportedLib["libs/unsupported-browser"]
-  pnfLib["libs/page-not-found"]
-  remoteLib["libs/remote (new)"]
-  setupLib["libs/chirimen-setup (new)"]
-  fileMgrLib["libs/file-manager (new)"]
+  consoleLib[libs/console]
+  panel[libs/chirimen-panel]
+  editorLib[libs/editor]
+  wifiLib[libs/wifi]
+  i2cLib[libs/i2cdetect]
+  exampleLib[libs/example]
+  unsupportedLib[libs/unsupported-browser]
+  pnfLib[libs/page-not-found]
+  remoteLib[libs/remote]
+  setupLib[libs/chirimen-setup]
+  fileMgrLib[libs/file-manager]
 
   appDashboard --> consoleLib
   appDashboard --> unsupportedLib
@@ -117,16 +111,16 @@ flowchart LR
   consoleLib --> panel
 
   editorLib --> webserial
-
-  panel --> editorLib
+  i2cLib --> webserial
+  exampleLib --> webserial
+  remoteLib --> webserial
+  setupLib --> webserial
+  fileMgrLib --> webserial
   panel --> webserial
 
-  wifiLib --> webserial
+  %% wifi: wifi -> dialogs -> web-serial
   wifiLib --> dialogs
-
-  i2cLib --> webserial
-
-  exampleLib --> editorLib
+  dialogs --> webserial
 
   consoleLib --> sharedUi
   consoleLib --> guards
@@ -141,7 +135,6 @@ flowchart LR
   setupLib --> sharedUi
   fileMgrLib --> sharedUi
 ```
-
 ---
 
 ### 3. 画面単位の責務分担とコンポーネント設計方針
