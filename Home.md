@@ -1,4 +1,4 @@
-# Welcome to the chirimen-ng-web-serial-console wiki!
+# Welcome to the CHIRIMEN Lite Dashboard wiki!
 
 ## 既存実装概要
 - [PiZeroWebSerialConsole.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/PiZeroWebSerialConsole.html)
