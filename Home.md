@@ -5,6 +5,7 @@
 - [WiFiPanel.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/WiFiPanel.html)
 - [chirimenPanel.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/chirimenPanel.html)
 - [MonacoEditorWindow.html](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/MonacoEditorWindow.html)
+- [PiZeroWebSerialConsole](https://github.com/chirimen-oh/PiZeroWebSerialConsole)
 
 ## 概要設計
 
