@@ -64,30 +64,31 @@ flowchart TD
   - feature libs (`console`, `wifi`, `example` 等) → infrastructure libs (`web-serial`, `shared/ui`, `dialogs`, `shared/guards`) に依存。
   - 横方向依存は最小限にし、UI 専用 libs（`shared/ui`, `dialogs`）を通じて見た目を共有。
 
+### 修正版 mermaid（サブグラフなし・GitHub Wiki 向け）
+
+GitHub Wiki での互換性を優先して、サブグラフや少し凝った構文をやめたシンプル版にしました。  
+`2. Nx ライブラリ構成の整理・役割定義` の mermaid 部分を、以下に差し替えてください。
+
 ```mermaid
 flowchart LR
-  appDashboard[apps/dashboard]
+  appDashboard["apps/dashboard"]
 
-  subgraph infra[infra libs]
-    ui[libs/shared/ui]
-    dialogs[libs/dialogs]
-    guards[libs/shared/guards]
-    webserial[libs/web-serial]
-  end
+  sharedUi["libs/shared/ui"]
+  dialogs["libs/dialogs"]
+  guards["libs/shared/guards"]
+  webserial["libs/web-serial"]
 
-  subgraph features[feature libs]
-    consoleLib[libs/console]
-    panel[libs/chirimen-panel]
-    editorLib[libs/editor]
-    wifiLib[libs/wifi]
-    i2cLib[libs/i2cdetect]
-    exampleLib[libs/example]
-    unsupportedLib[libs/unsupported-browser]
-    pnfLib[libs/page-not-found]
-    remoteLib[libs/remote (new)]
-    setupLib[libs/chirimen-setup (new)]
-    fileMgrLib[libs/file-manager (new)]
-  end
+  consoleLib["libs/console"]
+  panel["libs/chirimen-panel"]
+  editorLib["libs/editor"]
+  wifiLib["libs/wifi"]
+  i2cLib["libs/i2cdetect"]
+  exampleLib["libs/example"]
+  unsupportedLib["libs/unsupported-browser"]
+  pnfLib["libs/page-not-found"]
+  remoteLib["libs/remote (new)"]
+  setupLib["libs/chirimen-setup (new)"]
+  fileMgrLib["libs/file-manager (new)"]
 
   appDashboard --> consoleLib
   appDashboard --> unsupportedLib
@@ -111,10 +112,18 @@ flowchart LR
 
   exampleLib --> editorLib
 
-  features --> ui
-  features --> guards
+  consoleLib --> sharedUi
+  consoleLib --> guards
+  panel --> sharedUi
+  wifiLib --> sharedUi
+  i2cLib --> sharedUi
+  exampleLib --> sharedUi
+  unsupportedLib --> sharedUi
+  pnfLib --> sharedUi
+  remoteLib --> sharedUi
+  setupLib --> sharedUi
+  fileMgrLib --> sharedUi
 ```
-
 ---
 
 ### 3. 画面単位の責務分担とコンポーネント設計方針
