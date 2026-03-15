@@ -9,7 +9,7 @@
 
 ## 概要設計
 
-- [CHIRIMEN Lite Console 要件](https://github.com/gurezo/chirimen-lite-dashboard/wiki/CHIRIMEN-Lite-Dashbord-%E8%A6%81%E4%BB%B6)
+- [CHIRIMEN Lite Console 要件](https://github.com/gurezo/chirimen-lite-console/wiki/CHIRIMEN-Lite-Console-%E8%A6%81%E4%BB%B6)
 - [Site Map](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/Site-map)
 - [State](https://github.com/gurezo/chirimen-ng-web-serial-console/wiki/State)
 
