@@ -1,5 +1,5 @@
 
-## CHIRIMEN Lite Dashboard 実装プラン
+## CHIRIMEN Lite Console 実装プラン
 
 ### 1. ルーティング & サイトマップ設計
 
