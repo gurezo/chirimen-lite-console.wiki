@@ -4,6 +4,8 @@
   - Angular で、UI 構築
   - Web Serial 通信は、以下のライブラリを使用
     - [@gurezo/web-serial-rxjs](https://github.com/gurezo/web-serial-rxjs)を使用
+  - ターミナル画面は、以下のライブラリを使用
+    - [@xterm/xterm](https://www.npmjs.com/package/@xterm/xterm)
   - エディタ画面は、以下のライブラリを使用
     - [monaco-editor](https://github.com/microsoft/monaco-editor)
     - [ngx-monaco-editor-v2](https://www.npmjs.com/package/ngx-monaco-editor-v2)
