@@ -65,8 +65,17 @@
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_21_51" src="https://github.com/user-attachments/assets/0f44f0f6-f61b-4e9f-a3c5-aba0e58ac424" />
 
-- `※不足：` セットアップ処理
+- `※不足：` セットアップ実行
 
 ### forever 表示
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_20_37" src="https://github.com/user-attachments/assets/f663ae09-0f15-4edf-aca6-5fe5d324dd60" />
+
+- `※不足：` 起動
+- `※不足：` 選択を停止
+- `※不足：` 全て停止
+- `※不足：` 更新
+
+
+
+
