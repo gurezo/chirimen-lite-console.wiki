@@ -27,4 +27,4 @@
 
 ### Example 表示
 
-<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 27 50" src="https://github.com/user-attachments/assets/98ef0d5d-7f84-4b28-8e1c-5f1c9b5f1508" />
+<img width="1351" height="1290" alt="screencapture-localhost-4200-example-2026-07-18-13_06_40" src="https://github.com/user-attachments/assets/07c2b46e-e9b9-4ed9-b3c8-58e5ac699cfb" />
