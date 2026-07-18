@@ -2,24 +2,28 @@
 
 ### Web Serail 接続前
 
-<img width="638" height="375" alt="スクリーンショット 2025-11-23 14 51 27" src="https://github.com/user-attachments/assets/f7ad168d-5c4a-461a-8cf3-ec0320e6d9b9" />
-
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-13_01_44" src="https://github.com/user-attachments/assets/32ae355b-af66-4bf3-a6fe-1266b8271e4b" />
 
 ### Web Serail 接続後
 
-<img width="638" height="375" alt="スクリーンショット 2025-11-23 14 48 12" src="https://github.com/user-attachments/assets/7907f34d-9768-459c-a570-8802ac52e3ba" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-12_58_02" src="https://github.com/user-attachments/assets/365a2d2a-2705-4cb9-aafc-0704b3a8e176" />
 
-### ピンアサイン表示
+#### ピンアサイン表示
+- 右 navi
 
-<img width="623" height="392" alt="スクリーンショット 2025-11-23 14 55 15" src="https://github.com/user-attachments/assets/29e1788f-b6d9-4e62-b947-d7561ec77b3b" />
+#### ファイルツリー表示
+
+- 左 navi
+
 
 ### Wifi 表示
 
-<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 07 30" src="https://github.com/user-attachments/assets/11e3faca-5eb1-4c1d-beef-636b91a0641b" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-wifi-2026-07-18-12_58_14" src="https://github.com/user-attachments/assets/b54552e1-052b-4dfe-9da9-7422303b335b" />
 
 ### エディタ 表示
 
-<img width="638" height="375" alt="スクリーンショット 2025-11-23 15 23 14" src="https://github.com/user-attachments/assets/145554ad-7b2f-4e34-9457-4b55ec20bd43" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-editor-2026-07-18-12_58_25" src="https://github.com/user-attachments/assets/eed44f89-621b-42ff-89cf-2a71730114c1" />
+
 
 ### Example 表示
 
