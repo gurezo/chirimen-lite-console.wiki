@@ -19,13 +19,13 @@
 
 ### Wifi 表示
 
-<img width="1351" height="1290" alt="screencapture-localhost-4200-wifi-2026-07-18-12_58_14" src="https://github.com/user-attachments/assets/b54552e1-052b-4dfe-9da9-7422303b335b" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-wifi-2026-07-18-13_15_26" src="https://github.com/user-attachments/assets/0cb07135-db6d-4cf4-b33d-7a2fa0f142f7" />
 
 ### エディタ 表示
 
-<img width="1351" height="1290" alt="screencapture-localhost-4200-editor-2026-07-18-12_58_25" src="https://github.com/user-attachments/assets/eed44f89-621b-42ff-89cf-2a71730114c1" />
-
+<img width="1351" height="968" alt="screencapture-localhost-4200-editor-2026-07-18-13_14_13" src="https://github.com/user-attachments/assets/14a586ea-7348-43ba-b6af-db9578321af3" />
 
 ### Example 表示
 
-<img width="1351" height="1290" alt="screencapture-localhost-4200-example-2026-07-18-13_06_40" src="https://github.com/user-attachments/assets/07c2b46e-e9b9-4ed9-b3c8-58e5ac699cfb" />
+<img width="1351" height="1290" alt="screencapture-localhost-4200-example-2026-07-18-13_15_55" src="https://github.com/user-attachments/assets/f9fb60dc-6466-4036-a3e1-e2ad4d4bf8f9" />
+
