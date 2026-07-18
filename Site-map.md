@@ -9,6 +9,9 @@
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_12_54" src="https://github.com/user-attachments/assets/d573cfec-c38e-4e48-a0a6-5be776352cd4" />
 
+- `バグ：` オートログイン
+
+
 #### Action Toolbar
 - `※実装済み：` I²C Detect 
 
@@ -17,8 +20,7 @@
 
 
 
-#### ピンアサイン表示
-- 右 navi
+#### ピンアサイン表示(右 navi)
 - `※実装済み：` パネルの開閉操作
 - `※不足：` レスポンシブル、幅の伸縮でピンの画像も伸縮
 
@@ -34,27 +36,36 @@
 - `※実装済み：` パネルの開閉操作
 - `※不足：` レスポンシブル、幅の伸縮
 - `※不足：` コンテキストメニュー
+- `バグ：` オートログイン後のファイルツリー表示
 
 ### Wifi 表示
 
 <img width="675" height="484" alt="screencapture-localhost-4200-wifi-2026-07-18-13_15_26" src="https://github.com/user-attachments/assets/0cb07135-db6d-4cf4-b33d-7a2fa0f142f7" />
+
+- `※不足：` レイアウト見直し
+- `※不足：` SSID / Password 設定ダイアログ
+- `※不足：` Wifi 設定後の再起動
 
 ### エディタ 表示
 
 <img width="675" height="484" alt="screencapture-localhost-4200-editor-2026-07-18-13_24_45" src="https://github.com/user-attachments/assets/8beb20bd-b85d-48b1-913b-dc226c4dc16f" />
 
 #### editor Toolbar
-* save
-* format
+- save
+- format
 
 
 ### Example 表示
 
 <img width="675" height="645" alt="screencapture-localhost-4200-example-2026-07-18-13_24_56" src="https://github.com/user-attachments/assets/5e5b3e96-05ce-4ef7-9236-0d567b67aac5" />
 
+- `※不足：` 最新情報との同期
+
 ### setup 表示
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_21_51" src="https://github.com/user-attachments/assets/0f44f0f6-f61b-4e9f-a3c5-aba0e58ac424" />
+
+- `※不足：` セットアップ処理
 
 ### forever 表示
 
