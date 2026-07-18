@@ -2,7 +2,7 @@
 
 ### Web Serail 接続前
 
-<img width="1351" height="1290" alt="screencapture-localhost-4200-terminal-2026-07-18-13_01_44" src="https://github.com/user-attachments/assets/32ae355b-af66-4bf3-a6fe-1266b8271e4b" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-13_10_28" src="https://github.com/user-attachments/assets/70c38b18-70a5-42dc-8417-e131906a1355" />
 
 ### Web Serail 接続後
 
