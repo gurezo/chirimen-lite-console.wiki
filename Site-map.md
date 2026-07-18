@@ -29,3 +29,10 @@
 
 <img width="1351" height="1290" alt="screencapture-localhost-4200-example-2026-07-18-13_15_55" src="https://github.com/user-attachments/assets/f9fb60dc-6466-4036-a3e1-e2ad4d4bf8f9" />
 
+### setup 表示
+
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-13_21_51" src="https://github.com/user-attachments/assets/0f44f0f6-f61b-4e9f-a3c5-aba0e58ac424" />
+
+### forever 表示
+
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-13_20_37" src="https://github.com/user-attachments/assets/f663ae09-0f15-4edf-aca6-5fe5d324dd60" />
