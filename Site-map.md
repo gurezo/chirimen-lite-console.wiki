@@ -6,7 +6,8 @@
 
 ### Web Serail 接続後
 
-<img width="1351" height="1290" alt="screencapture-localhost-4200-terminal-2026-07-18-12_58_02" src="https://github.com/user-attachments/assets/365a2d2a-2705-4cb9-aafc-0704b3a8e176" />
+<img width="1351" height="968" alt="screencapture-localhost-4200-terminal-2026-07-18-13_12_54" src="https://github.com/user-attachments/assets/d573cfec-c38e-4e48-a0a6-5be776352cd4" />
+
 
 #### ピンアサイン表示
 - 右 navi
