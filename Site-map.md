@@ -23,11 +23,11 @@
 
 ### エディタ 表示
 
-<img width="675" height="484" alt="screencapture-localhost-4200-editor-2026-07-18-13_14_13" src="https://github.com/user-attachments/assets/14a586ea-7348-43ba-b6af-db9578321af3" />
+<img width="675" height="484" alt="screencapture-localhost-4200-editor-2026-07-18-13_24_45" src="https://github.com/user-attachments/assets/8beb20bd-b85d-48b1-913b-dc226c4dc16f" />
 
 ### Example 表示
 
-<img width="675" height="484" alt="screencapture-localhost-4200-example-2026-07-18-13_15_55" src="https://github.com/user-attachments/assets/f9fb60dc-6466-4036-a3e1-e2ad4d4bf8f9" />
+<img width="675" height="645" alt="screencapture-localhost-4200-example-2026-07-18-13_24_56" src="https://github.com/user-attachments/assets/5e5b3e96-05ce-4ef7-9236-0d567b67aac5" />
 
 ### setup 表示
 
