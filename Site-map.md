@@ -9,13 +9,12 @@
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_12_54" src="https://github.com/user-attachments/assets/d573cfec-c38e-4e48-a0a6-5be776352cd4" />
 
-#### Header Toolbar
 #### Action Toolbar
+* I²C Detect ※実装済み
 
 #### Breadcrumb
 * 左 navi の場所に合わせて、パンくずを生成
 
-* 各機能へのナビゲーション
 
 
 #### ピンアサイン表示
@@ -49,6 +48,11 @@
 ### エディタ 表示
 
 <img width="675" height="484" alt="screencapture-localhost-4200-editor-2026-07-18-13_24_45" src="https://github.com/user-attachments/assets/8beb20bd-b85d-48b1-913b-dc226c4dc16f" />
+
+#### editor Toolbar
+* save
+* format
+
 
 ### Example 表示
 
