@@ -4,18 +4,43 @@
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_10_28" src="https://github.com/user-attachments/assets/70c38b18-70a5-42dc-8417-e131906a1355" /> 
 
+
 ### Web Serail 接続後
 
 <img width="675" height="484" alt="screencapture-localhost-4200-terminal-2026-07-18-13_12_54" src="https://github.com/user-attachments/assets/d573cfec-c38e-4e48-a0a6-5be776352cd4" />
 
+#### Header Toolbar
+#### Action Toolbar
+
+#### Breadcrumb
+* 左 navi の場所に合わせて、パンくずを生成
+
+* 各機能へのナビゲーション
+
 
 #### ピンアサイン表示
 - 右 navi
+* パネルの開閉操作
+
+##### 不足機能
+- レスポンシブル、幅の伸縮でピンの画像も伸縮
+
+#### ターミナル表示
+
+##### 不足機能
+- レスポンシブル、幅の伸縮
+- clear コマンドでターミナルクリア
+- logout で、接続前まで戻す
+
 
 #### ファイルツリー表示
 
 - 左 navi
+* パネルの開閉操作
 
+##### 不足機能
+- レスポンシブル、幅の伸縮
+- コンテキストメニュー
 
 ### Wifi 表示
 
