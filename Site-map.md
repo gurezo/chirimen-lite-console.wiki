@@ -6,6 +6,8 @@
 
 ### Web Serail 接続後
 
+http://localhost:4200/terminal
+
 <img width="675" height="258" alt="CHIRIMEN Lite Console (1)" src="https://github.com/user-attachments/assets/a17e2dc2-af01-4f3e-83b7-fcc465429718" />
 
 #### ピンアサイン表示(右 navi)
